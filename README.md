@@ -86,14 +86,6 @@ mern-crud-dockerized/
 │   ├── package-lock.json
 │   └── vite.config.js
 │
-├── screenshots/
-│   ├── 01-frontend-app.png
-│   ├── 02-frontend-dockerfile.png
-│   ├── 03-backend-dockerfile.png
-│   ├── 04-docker-compose.png
-│   ├── 05-docker-compose-ps.png
-│   └── 06-dockerhub-images.png
-│
 ├── .env.example
 ├── .gitignore
 ├── docker-compose.yml
